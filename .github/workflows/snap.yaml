@@ -25,7 +25,7 @@ jobs:
       snap-file: ${{ steps.build-snap.outputs.snap }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2.8.0
+        uses: actions/checkout@v7.0.1
 
       - name: Install snapcraft
         run: |
@@ -35,7 +35,7 @@ jobs:
 
       # Upload the snap file as an artifact
       - name: Upload Artifact
-        uses: actions/upload-artifact@v4.6.2
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: ngrok-snaps
           path: ./*.snap
@@ -51,7 +51,7 @@ jobs:
     needs: build # Wait for the build job to complete
     steps:
       - name: Download All Snap Artifacts
-        uses: actions/download-artifact@v4.3.0
+        uses: actions/download-artifact@v8.0.2
         with:
           path: ngrok-snaps
           merge-multiple: true
