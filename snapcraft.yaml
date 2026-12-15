@@ -24,15 +24,15 @@ parts:
   ngrok:
     plugin: dump # used for unpacking the zip files
     source:
-      - on amd64 to amd64: https://bin.ngrok.com/a/jmvoXLz81ur/ngrok-v3-3.39.14-linux-amd64.zip
-      - on amd64 to i386: https://bin.ngrok.com/a/kK1D2KTSfET/ngrok-v3-3.39.14-linux-386.zip
-      - on amd64 to armhf: https://bin.ngrok.com/a/ak7R4yg2Vwm/ngrok-v3-3.39.14-linux-arm.zip
-      - on amd64 to arm64: https://bin.ngrok.com/a/5Ma9BWahbfU/ngrok-v3-3.39.14-linux-arm64.zip
-      - on amd64 to s390x: https://bin.ngrok.com/a/hw1VXUCAm5F/ngrok-v3-3.39.14-linux-s390x.zip
+      - on amd64 to amd64: https://bin.ngrok.com/a/4e3NvbAtr9H/ngrok-v3-3.39.15-linux-amd64.zip
+      - on amd64 to i386: https://bin.ngrok.com/a/dNntZm1VSPu/ngrok-v3-3.39.15-linux-386.zip
+      - on amd64 to armhf: https://bin.ngrok.com/a/9SoLNK273jn/ngrok-v3-3.39.15-linux-arm.zip
+      - on amd64 to arm64: https://bin.ngrok.com/a/4izk9NYgoV9/ngrok-v3-3.39.15-linux-arm64.zip
+      - on amd64 to s390x: https://bin.ngrok.com/a/3J7Whknj7rH/ngrok-v3-3.39.15-linux-s390x.zip
     override-pull:
       | # pwd is the part's source directory in parts/<part name>/src/
       craftctl default
-      craftctl set version=3.39.14
+      craftctl set version=3.39.15
 
 plugs:
   ngrok-config:
